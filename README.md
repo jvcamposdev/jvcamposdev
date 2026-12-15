@@ -1,13 +1,12 @@
  <div align="center">
 
-# ✨ Olá! Eu sou João Campos! ✨
+# ✨ Olá! Eu sou João vitor Campos! ✨
 
 ### 🎓 Estudante de Análise e Desenvolvimento de Sistemas
 
 💻 Desenvolvedor em formação | Apaixonado por tecnologia
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -19,7 +18,6 @@
 
 - 🎓 Estudante de **Análise e Desenvolvimento de Sistemas na Unisuam**.
 - ☕ Estudando Java e lógica de programação.
-- 🐍 Conhecimentos básicos em Python.
 - 🔧 Aprendendo Git e GitHub para versionamento de código.
 - 🧠 Gosto de resolver problemas e aprender novas tecnologias.
 - 🚀 Busco oportunidades para iniciar minha carreira na área de tecnologia.
@@ -32,7 +30,6 @@
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -68,7 +65,7 @@ Um sistema em Java que simula o gerenciamento de uma cantina escolar.
 
 **Tecnologias:** Java, Scanner, estruturas condicionais, estruturas de repetição e métodos.
 
-🔗 [Conheça meu GitHub](https://github.com/jvcamposdev)
+🔗 [Meu GitHub](https://github.com/jvcamposdev)
 
 ---
 
@@ -90,9 +87,11 @@ Estou aberto a trocar conhecimentos, receber feedbacks sobre meus códigos e apr
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jvcamposdev/)
+
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jvcamposdev)
 
-<!-- Adicione seu LinkedIn aqui -->
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jvcelp@gmail.com)
 
 </div>
 
